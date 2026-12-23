@@ -146,7 +146,7 @@ contains
 
   !> Spin Purifies Non-Aufbau excited state energy and forces
   subroutine postProcessDets(this, energies, qOutput, qDets, qBlockOut, qBlockDets, dipoleMoment,&
-      & stress, tripletStress, mixedStress, derivs, tripletderivs, mixedderivs)
+      & stress, tripletStress, mixedStress, derivs, tripletDerivs, mixedDerivs)
 
     !> Instance
     class(TDftbDeterminants), intent(inout) :: this

@@ -45,6 +45,7 @@ Fixed
 
 - Fixed xTB forces and stress when several NonAufbau determinants are
   evaluated at the same geometry.
+
 - Fixed periodic NonAufbau forces without spin purification and the pressure
   and lattice derivatives reported for spin-purified states.
 
